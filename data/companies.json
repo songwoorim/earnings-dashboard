@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:31:05.340Z",
+ "updatedAt": "2027-01-01T01:45:59.459Z",
  "companies": [
   {
    "id": "AAPL",
@@ -364,19 +364,6 @@
    "source": "DART",
    "quarters": [
     {
-     "periodEnd": "2024-12-31",
-     "q": "2024Q4",
-     "revenue": 757883,
-     "op": 64927,
-     "net": 77544,
-     "assets": 5145319,
-     "liab": 1123399,
-     "cash": 537056,
-     "debt": 193302,
-     "ocf": 220223,
-     "capex": 150855
-    },
-    {
      "periodEnd": "2025-03-31",
      "q": "2025Q1",
      "revenue": 791405,
@@ -481,19 +468,6 @@
    "source": "DART",
    "quarters": [
     {
-     "periodEnd": "2024-12-31",
-     "q": "2024Q4",
-     "revenue": 197670,
-     "op": 80828,
-     "net": 80065,
-     "assets": 1198552,
-     "liab": 459395,
-     "cash": 112051,
-     "debt": 52522,
-     "ocf": 110211,
-     "capex": 72731
-    },
-    {
      "periodEnd": "2025-03-31",
      "q": "2025Q1",
      "revenue": 176391,
@@ -597,19 +571,6 @@
    "unitLabel": "억원",
    "source": "DART",
    "quarters": [
-    {
-     "periodEnd": "2024-12-31",
-     "q": "2024Q4",
-     "revenue": 466237,
-     "op": 28222,
-     "net": 24742,
-     "assets": 3397984,
-     "liab": 2195225,
-     "cash": 190149,
-     "debt": 1564894,
-     "ocf": -39312,
-     "capex": 24367
-    },
     {
      "periodEnd": "2025-03-31",
      "q": "2025Q1",
